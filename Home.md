@@ -14,20 +14,34 @@ This would generate public key (public_key.pem) , private key (private_key.pem) 
 
 #### Getting a certificate : 
 
-
+Get the certificate by filling the required fields at http://ec2-54-186-156-11.us-west-2.compute.amazonaws.com/
 
 ### Running GNS Server
 #### Clone the latest version of GNS
 `$git clone https://github.com/ramtejatadishetti/GNS.git`
 
+Build and run the latest version.
+
+`$ cd gns`
+
+`$ ant`
+
+`$ bin/gpServer.sh restart all`
+
 #### Steps for adding a trusted CA to certificate trust store :
 
 Add the trusted ca using key tool.
 
-`$keytool -import -trustcacerts -file <path_to_ca_crt> -alias <alias_name> -keystore <trustStoreFile>`
+`$keytool -import -trustcacerts -file <path_to_ca_crt> -alias <alias_name> -keystore conf/<trustStoreFile>`
 
 You will be prompted for keystore password and confirmation to add the certificate into truststore.
 
 #### Steps for deleting a trusted CA from a certificate trust store :
 
 `$keytool -delete -alias <alias_name> -keystore <trustStoreFile>`
+
+#### Steps for certificate based account registration:
+
+`$ bin/cli.sh`
+
+`GNS Commandline Prompt> account_create_with_certificate <certificate_received_over mail> <private_key_generated earlier> <user_defined_password>`
