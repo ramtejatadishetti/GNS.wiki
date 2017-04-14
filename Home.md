@@ -1,14 +1,22 @@
-#### Requirements :
-openssl, keytool
+Prerequisites: `openssl`, `keytool`, `bash`,`ant`
 
 #### Creating a public, private key pair :
 
-Use create_public_private_pair.sh to generate public and private key pair.
+Get create_public_private_pair.sh from https://drive.google.com/file/d/0B4QNGl-u8a2QSFVvaDU2Wmx4Q00/view
 
-`./create_public_private_pair.sh`
+Use that script to generate public and private key pair.
 
-This would generate public key (public_key.pem) , private key (private_key.pem) in the same directory
+`$ chmod +x create_public_private_pair.sh`
 
+  `$ ./create_public_private_pair.sh`
+
+This would generate public key (public_key.pem) , private key (private_key.pem) in the same directory.
+
+#### Getting a certificate : 
+
+
+
+### Running GNS Server
 #### Clone the latest version of GNS
 `$git clone https://github.com/ramtejatadishetti/GNS.git`
 
