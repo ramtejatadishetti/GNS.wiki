@@ -14,7 +14,7 @@ This would generate public key (public_key.pem) , private key (private_key.pem) 
 
 #### Getting a certificate : 
 
-Get the certificate by filling the required fields at http://ec2-54-186-156-11.us-west-2.compute.amazonaws.com/
+Get the certificate using the public key generated earlier by filling the form at http://ec2-54-186-156-11.us-west-2.compute.amazonaws.com/
 
 ### Running GNS Server
 #### Clone the latest version of GNS
