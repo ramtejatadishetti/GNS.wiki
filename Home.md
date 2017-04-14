@@ -16,6 +16,9 @@ This would generate public key (public_key.pem) , private key (private_key.pem) 
 
 Get the certificate using the public key generated earlier by filling the form at http://ec2-54-186-156-11.us-west-2.compute.amazonaws.com/
 
+Currently name allocation  is done on first-come-first-serve basis. If there is already a name registered with the name provided in form, user is requested to refill the form with new name.
+
+
 ### Running GNS Server
 #### Clone the latest version of GNS
 `$git clone https://github.com/ramtejatadishetti/GNS.git`
