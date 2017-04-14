@@ -1,5 +1,9 @@
 Prerequisites: `openssl`, `keytool`, `bash`,`ant`
 
+#### Getting a certificate : 
+
+For requesting a certificate from a name certifying service user need to provide a public key and the name associated with it.
+
 #### Creating a public, private key pair :
 
 Get create_public_private_pair.sh from https://drive.google.com/file/d/0B4QNGl-u8a2QSFVvaDU2Wmx4Q00/view
@@ -11,8 +15,6 @@ Use that script to generate public and private key pair.
   `$ ./create_public_private_pair.sh`
 
 This would generate public key (public_key.pem) , private key (private_key.pem) in the same directory.
-
-#### Getting a certificate : 
 
 Get the certificate using the public key generated earlier by filling the form at http://ec2-54-186-156-11.us-west-2.compute.amazonaws.com/
 
