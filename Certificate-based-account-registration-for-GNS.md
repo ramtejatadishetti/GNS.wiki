@@ -44,7 +44,7 @@ You will be prompted for keystore password and confirmation to add the certifica
 
 `$keytool -delete -alias <alias_name> -keystore <trustStoreFile>`
 
-#### Steps for certificate based account registration:
+### Steps for certificate based account registration:
 
 We use command line gns client for certificate based registration.
 
