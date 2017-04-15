@@ -22,7 +22,7 @@ Currently name allocation  is done on first-come-first-serve basis. If there is 
 
 ### Running GNS Server
 #### Clone the latest version of GNS
-`$git clone https://github.com/ramtejatadishetti/GNS.git`
+`git clone https://github.com/ramtejatadishetti/GNS.git`
 
 Build and run the latest version.
 
