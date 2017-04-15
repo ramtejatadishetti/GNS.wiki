@@ -10,9 +10,9 @@ Get create_public_private_pair.sh from https://drive.google.com/file/d/0B4QNGl-u
 
 Use that script to generate public and private key pair.
 
-`$ chmod +x create_public_private_pair.sh`
+`chmod +x create_public_private_pair.sh`
 
-  `$ ./create_public_private_pair.sh`
+`./create_public_private_pair.sh`
 
 This would generate public key (public_key.pem) , private key (private_key.pem) in the same directory.
 
@@ -26,29 +26,29 @@ Currently name allocation  is done on first-come-first-serve basis. If there is 
 
 Build and run the latest version.
 
-`$ cd gns`
+`cd gns`
 
-`$ ant`
+`ant`
 
-`$ bin/gpServer.sh restart all`
+`bin/gpServer.sh restart all`
 
 #### Steps for adding a trusted CA to certificate trust store :
 
 Add the trusted ca using key tool.
 
-`$keytool -import -trustcacerts -file <path_to_ca_crt> -alias <alias_name> -keystore conf/<trustStoreFile>`
+`keytool -import -trustcacerts -file <path_to_ca_crt> -alias <alias_name> -keystore conf/<trustStoreFile>`
 
 You will be prompted for keystore password and confirmation to add the certificate into truststore.
 
 #### Steps for deleting a trusted CA from a certificate trust store :
 
-`$keytool -delete -alias <alias_name> -keystore <trustStoreFile>`
+`keytool -delete -alias <alias_name> -keystore <trustStoreFile>`
 
 ### Steps for certificate based account registration:
 
 We use command line gns client for certificate based registration.
 
-`$ bin/cli.sh`
+`bin/cli.sh`
 
 `GNS Commandline Prompt> account_create_with_certificate <certificate_received_over mail> <private_key_generated earlier> <user_defined_password>`
 
