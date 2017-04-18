@@ -56,6 +56,6 @@ We use command line gns client for certificate based registration.
 
 `bin/cli.sh`
 
-`GNS Commandline Prompt> account_create_with_certificate <certificate_received_over mail> <private_key_generated earlier> <user_defined_password>`
+`GNS Commandline Prompt> account_create_with_certificate <path_to_certificate> <private_key_generated earlier> <user_defined_password>`
 
 This would create the GUID with the subject name given in the certificate.
