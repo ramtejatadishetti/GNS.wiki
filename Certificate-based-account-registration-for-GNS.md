@@ -52,10 +52,33 @@ You will be prompted for keystore password and confirmation to add the certifica
 
 ### Steps for certificate based account registration:
 
-We use command line gns client for certificate based registration.
+We could use command line gns client for certificate based registration.
 
 `bin/cli.sh`
 
-`GNS Commandline Prompt> account_create_with_certificate <path_to_certificate> <private_key_generated earlier> <user_defined_password>`
+After starting the cli client you should see a prompt like this
 
+```
+ GNS Client Version: 1.19.13_build48 
+ Connected to GNS.
+ GNS CLI - Connected to GNS>
+ ```
+We could register the account using certificate (received over mail), private key(which we generated earlier). 
+
+```
+GNS CLI - Support of GNS>  account_create_with_certificate "<path_to_certificate_file>" "<path_to private_key>" "password"
+
+```
 This would create the GUID with the subject name given in the certificate.
+
+Verifying the account creation : 
+
+We could use any of the commands like key_lookup, guid_use for verifying the account creation.
+
+```
+GNS CLI - Support of GNS> key_lookup "My Gns Name"
+My Gns Name public key is 30820122300D06092A864886F70D01010105000382010F003082010A0282010100CFD2247580A4A35661874B10EE6A6B2F00D00F04E75E59<string trimmed>
+```
+
+
+
