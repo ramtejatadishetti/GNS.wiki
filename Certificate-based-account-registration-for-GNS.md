@@ -48,7 +48,7 @@ You will be prompted for keystore password and confirmation to add the certifica
 
 #### Steps for deleting a trusted CA from a certificate trust store :
 
-`keytool -delete -alias <alias_name> -keystore <trustStoreFile>`
+`keytool -delete -alias <alias_name> -keystore conf/trustStore.jks`
 
 ### Steps for certificate based account registration:
 
