@@ -32,7 +32,10 @@ Build and run the latest version.
 
 `bin/gpServer.sh restart all`
 
-#### Steps for adding a trusted CA to certificate trust store :
+Currently GNS Server uses `conf/trustStore.jks` as the key store for storing certificates trusted by GNS server.
+Inorder to validate the certificates issued by a name certifying service, name certifying service itself should be added as trusted CA to the trust store of validating party. 
+
+#### Steps for adding a trusted CA to certificate trust store of GNS:
 
 Add the trusted ca using key tool.
 
