@@ -16,7 +16,7 @@ Use that script to generate public and private key pair.
 
 This would generate public key (public_key.pem) , private key (private_key.pem) in the same directory.
 
-Get the certificate using the public key generated earlier by filling the form at http://ec2-54-191-10-183.us-west-2.compute.amazonaws.com
+Get the certificate using the public key generated earlier by filling the form at http://ec2-54-191-10-183.us-west-2.compute.amazonaws.com:8080/
 
 Currently name allocation  is done on first-come-first-serve basis. If there is already a name registered with the name provided in form, user is requested to refill the form with new name. After filling the form , certificate is mailed to the user using the mail-address given in form.
 
